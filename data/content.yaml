@@ -12,7 +12,7 @@ BasicInfo:
     - Icon: fas fa-map-marker-alt
       Info: Aveiro, Portugal
 
-Profile: I'm a software developer with experience ranging from large-scale B2B software to product websites for small customers. Whatever the project, I always strive to keep the end-customer in mind in order to provide the best possible user experience.
+Profile: I'm a software developer with six years of experience ranging from large-scale B2B software to product websites for small customers. Whatever the project, I always strive to keep the end-customer in mind in order to provide the best possible user experience.
 
 Experience:
   - Employer: Uniguest
@@ -50,22 +50,29 @@ Education:
     Place: Escola Secundária Damião de Goes
 
 Skills:
-  - Family: Programming
+  - Family: Programming Languages
     Items:
       - C#
-      - Javascript
+      - JavaScript
+      - TypeScript
       - Python
       - CSS
       - SASS
-      - SQL
-      - Bash
-      - MATLAB
   - Family: Frameworks
     Items:
+      - .NET
+      - NodeJS
+      - ExpressJS
       - React
       - Angular
       - Hugo
       - Flask
+  - Family: Databases
+    Items:
+      - SQL Server
+      - LiteDB
+      - MongoDB
+      - PostgreSQL
   - Family: Developer Tools
     Items:
       - Git
@@ -73,11 +80,23 @@ Skills:
       - Docker
       - Jenkins
       - Postman
+      - VSCode
+      - Visual Studio
+      - Unity3D
   - Family: Misc
     Items:
       - Windows
       - Linux
       - MacOS
+      - Agile
+      - Scrum
+      - REST
+      - SOAP
+      - CI/CD
+      - TDD
+      - SOLID
+      - OOP
+      - Microservices
 
 Languages:
   - Name: Portuguese
@@ -93,4 +112,4 @@ Interests:
   - CompSci
   - Literature
   - Astronomy
-  - Heavy Metal
+  - Videogames
