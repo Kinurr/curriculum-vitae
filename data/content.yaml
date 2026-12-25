@@ -12,20 +12,19 @@ BasicInfo:
     - Icon: fas fa-map-marker-alt
       Info: Aveiro, Portugal
 
-Profile: I'm a software developer with six years of experience ranging from large-scale B2B software to product websites for small customers. Whatever the project, I always strive to keep the end-customer in mind in order to provide the best possible user experience.
+Profile: I'm a software developer with experience in everything from large-scale B2B software to product websites for small customers. Whatever the project, I always strive to keep the end-customer in mind in order to provide the best possible user experience.
 
 Experience:
   - Employer: OutSystems
-    Place: Linda-A-Velha, Portugal
+    Place: Lisbon, Portugal
     Positions:
       - Title: Software Engineer
         Date: Oct 2025 - Present
         Details:
-          - Converted a legacy digital signage management Windows application to a modern web app that fits a SASS model.
-          - Built a large-scale resource management web app to book and manage desks, parking spaces, and other such resources within one or more buildings.
-          - Designed and implemented software to manage several hundreds of digital signage devices all pulling from a central API, ensuring balanced data loads, stability, and multiple fallback mechanisms to guarantee 24/7 operation.
-          - Worked with my team to manage both customer and stakeholder requirements, ensuring everyone involved with the project is kept happy and up to date.
-        Badges: ['ReactJS', '.NET', 'Javascript', 'C#', 'Angular', 'CSS', 'SCSS', 'LiteDB', 'Web', 'Agile']
+          - Became a key part of the OutSystems Model Team to continuouslyprovide AI-powered features to the OutSystems low-code platform.
+          - Work with the design team to ensure that the product remains intuitive and easy to use while providing cutting-edge functionality.
+          - Adopted a team-centric agentic workflow that ensures speedy delivery on par with the rest of the market.
+        Badges: ['C#', '.NET', 'OutSystems', 'AI', 'LLMs', 'Claude', 'Prompt Engineering', 'Web', 'Agile']
   - Employer: Uniguest
     Place: Porto, Portugal
     Positions:
@@ -56,9 +55,9 @@ Experience:
           - Brought an extensive legacy codebase up to modern standards while in close contact with the customer, understanding and continuously implementing their requirements into the new product.
         Badges: ['.NET', 'C#', 'Angular', 'SOAP', 'REST']
 
-Education:
-  - Course: High School Diploma in Science and Technology
-    Place: Escola Secundária Damião de Goes
+# Education:
+#   - Course: High School Diploma in Science and Technology
+#     Place: Escola Secundária Damião de Goes
 
 Skills:
   - Family: Programming Languages
@@ -77,7 +76,6 @@ Skills:
       - React
       - Angular
       - Hugo
-      - Flask
   - Family: Databases
     Items:
       - SQL Server
@@ -108,6 +106,11 @@ Skills:
       - SOLID
       - OOP
       - Microservices
+      - AI
+      - Agentic Coding
+      - Claude Code
+      - Cursor
+      - Google Gemini
 
 Languages:
   - Name: Portuguese
@@ -119,8 +122,8 @@ Languages:
 
 Interests:
   - Hiking
-  - Photography
   - CompSci
   - Literature
+  - Photography
   - Astronomy
-  - Videogames
+  - Board Games

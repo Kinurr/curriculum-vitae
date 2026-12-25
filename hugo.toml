@@ -1,3 +1,8 @@
 baseURL = 'https://example.org/'
 locale = 'en-us'
 title = 'CV José Figueiredo'
+
+[params]
+colorPrimary = "#4C7CE2"
+colorIconBackground = "#5884E2"
+colorRightColumnIconBackground = "#5884E2"
