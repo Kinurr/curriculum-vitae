@@ -1,4 +1,4 @@
-{{ $style := resources.Get "scss/main.scss" | resources.ExecuteAsTemplate "style.main.scss" . | toCSS | minify |
+{{ $style := resources.Get "scss/main.scss" | resources.ExecuteAsTemplate "style.main.scss" . | css.Sass | minify |
 fingerprint }}
 {{ $data := .Scratch.Get "data" }}
 
@@ -31,6 +31,6 @@ fingerprint }}
     {{ end }}
 
     {{ if .Site.Config.Services.GoogleAnalytics.ID }}
-    {{ template "_internal/google_analytics.html" . }}
+    {{ partial "google_analytics.html" . }}
     {{ end }}
 </head>

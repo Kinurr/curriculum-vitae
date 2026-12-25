@@ -1,3 +1,5 @@
+@use "../mixins" as *;
+
 .interests {
     display: block;
     -moz-column-count: 2;

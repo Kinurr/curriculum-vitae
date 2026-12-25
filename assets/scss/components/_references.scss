@@ -1,3 +1,6 @@
+@use "../abstract" as *;
+@use "../mixins" as *;
+
 .references {
     &__item {
         display: inline-block;

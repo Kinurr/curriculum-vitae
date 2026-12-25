@@ -1,39 +1,38 @@
-$color-light: {{ .Site.Params.colorLight | default "#fff"}} !default;
-$color-dark: {{ .Site.Params.colorDark | default "#666"}} !default;
-$color-page-background: {{ .Site.Params.colorPageBackground | default "#ddd" }} !default;
+@use "abstract" with (
+    $color-light: {{ .Site.Params.colorLight | default "#fff"}},
+    $color-dark: {{ .Site.Params.colorDark | default "#666"}},
+    $color-page-background: {{ .Site.Params.colorPageBackground | default "#ddd" }},
 
-$color-primary: {{ .Site.Params.colorPrimary | default "#A3BCF9"}} !default;
+    $color-primary: {{ .Site.Params.colorPrimary | default "#A3BCF9"}},
 
-$color-secondary: {{ .Site.Params.colorSecondary | default "#aaa"}} !default;
+    $color-secondary: {{ .Site.Params.colorSecondary | default "#aaa"}},
 
-$color-icon-primary: {{ .Site.Params.colorIconPrimary | default "#fff"}} !default;
-$color-icon-background: {{ .Site.Params.colorIconBackground | default "#A7BBEC"}} !default;
+    $color-icon-primary: {{ .Site.Params.colorIconPrimary | default "#fff"}},
+    $color-icon-background: {{ .Site.Params.colorIconBackground | default "#A7BBEC"}},
 
-$color-right-col-background: {{ .Site.Params.colorRightColumnBackground | default "#f5f5f5" }} !default;
-$color-right-col-heading-text: {{ .Site.Params.colorRightColumnHeadingText | default "#666" }} !default;
-$color-right-col-body-text: {{ .Site.Params.colorRightColumnBodyText | default "#666" }} !default;
-$color-right-col-icon-primary: {{ .Site.Params.colorRightColumnIconPrimary | default "#fff" }} !default;
-$color-right-col-icon-background: {{ .Site.Params.colorRightColumnIconBackground | default "#A7BBEC" }} !default;
+    $color-right-col-background: {{ .Site.Params.colorRightColumnBackground | default "#f5f5f5" }},
+    $color-right-col-heading-text: {{ .Site.Params.colorRightColumnHeadingText | default "#666" }},
+    $color-right-col-body-text: {{ .Site.Params.colorRightColumnBodyText | default "#666" }},
+    $color-right-col-icon-primary: {{ .Site.Params.colorRightColumnIconPrimary | default "#fff" }},
+    $color-right-col-icon-background: {{ .Site.Params.colorRightColumnIconBackground | default "#A7BBEC" }},
 
-$pages: {{ .Site.Params.pages | default 1}} !default;
+    $pages: {{ .Site.Params.pages | default 1}},
+);
 
-@import "abstract";
-@import "functions";
-@import "mixins";
-@import "layout";
-@import "base";
-@import "typography";
+@use "layout";
+@use "base";
+@use "typography";
 
-@import "components/section";
-@import "components/side_section";
-@import "components/experience";
-@import "components/education";
-@import "components/references";
-@import "components/contact";
-@import "components/avatar";
-@import "components/skills";
-@import "components/languages";
-@import "components/interests";
-@import "components/404";
+@use "components/section";
+@use "components/side_section";
+@use "components/experience";
+@use "components/education";
+@use "components/references";
+@use "components/contact";
+@use "components/avatar";
+@use "components/skills";
+@use "components/languages";
+@use "components/interests";
+@use "components/404" as page-not-found;
 
-@import "custom";
+@use "custom";

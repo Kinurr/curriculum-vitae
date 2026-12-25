@@ -1,3 +1,6 @@
+@use "../abstract" as *;
+@use "../mixins" as *;
+
 .experience {
     &__extra_padding {
         padding-top: 4rem !important;

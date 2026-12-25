@@ -1,3 +1,23 @@
+// THEME SETTINGS (values are set from the site params in main.scss)
+$color-light: #fff !default;
+$color-dark: #666 !default;
+$color-page-background: #ddd !default;
+
+$color-primary: #A3BCF9 !default;
+
+$color-secondary: #aaa !default;
+
+$color-icon-primary: #fff !default;
+$color-icon-background: #A7BBEC !default;
+
+$color-right-col-background: #f5f5f5 !default;
+$color-right-col-heading-text: #666 !default;
+$color-right-col-body-text: #666 !default;
+$color-right-col-icon-primary: #fff !default;
+$color-right-col-icon-background: #A7BBEC !default;
+
+$pages: 1 !default;
+
 // WIDTHS
 $width-left-col: 56rem; // 70%
 $page-width: 80rem;

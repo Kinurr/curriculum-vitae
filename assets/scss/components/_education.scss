@@ -1,3 +1,5 @@
+@use "../mixins" as *;
+
 .education {
     &__item {
         @include avoid-break;
