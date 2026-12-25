@@ -8,7 +8,7 @@ BasicInfo:
     - Icon: fas fa-envelope
       Info: josemfigueiredo@outlook.pt
     - Icon: fas fa-globe
-      Info: <a class="contact__link" href="https://josefigueiredo.com" target="_blank">josefigueiredo.com</a>
+      Info: <a class="contact__link" href="https://josefigueiredo.net" target="_blank">josefigueiredo.net</a>
     - Icon: fas fa-map-marker-alt
       Info: Aveiro, Portugal
 
