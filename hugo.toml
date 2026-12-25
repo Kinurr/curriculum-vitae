@@ -6,3 +6,7 @@ title = 'CV José Figueiredo'
 colorPrimary = "#4C7CE2"
 colorIconBackground = "#5884E2"
 colorRightColumnIconBackground = "#5884E2"
+
+# keep the spaces between tags/skills when building with --minify (as GitHub does)
+[minify.tdewolff.html]
+keepWhitespace = true
